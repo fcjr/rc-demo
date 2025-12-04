@@ -1,0 +1,16 @@
+{
+  "$schema": "https://rcade.dev/manifest.schema.json",
+  "name": "my-awesome-demo",
+  "display_name": "my-awesome-demo",
+  "description": "my-awesome-demo",
+  "visibility": "public",
+  "authors": {
+    "display_name": "Frank"
+  },
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
